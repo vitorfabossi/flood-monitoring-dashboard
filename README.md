@@ -181,6 +181,14 @@ Open `http://localhost:8501` in your browser.
 - Thresholds and recommendations are educational, not official emergency protocols.
 - The application interface is currently in Brazilian Portuguese.
 
+
+## AI-Assisted Development
+
+ChatGPT was used as a learning and development assistant throughout the project, providing step-by-step technical guidance, explanations and debugging support.
+
+The development process focused on understanding the analytical logic, implementing dashboard features and validating the application through practical testing.
+
+
 ## Acknowledgments
 
 Developed as part of the FIAP Data Science program by the Guardiões da Paulista academic team.
